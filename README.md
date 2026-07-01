@@ -1,4 +1,4 @@
-# 🇹🇭 Thai Docx Helper for Python
+# 🇹🇭 Thai Docx Helper for Python & Node.js
 
 A lightweight helper utility for `python-docx` to correctly format Thai text by explicitly setting the **Complex Script (CS)** and Language properties in the underlying XML. 
 
@@ -23,8 +23,8 @@ This script solves the issue by correctly injecting `<w:lang w:val="th-TH" w:bid
 
 ## 🛠️ Usage / วิธีใช้งาน
 
-1. See `.agents/skills/thai_docx/scripts/thai_docx_helper.py` for the core helper script. (ดูโค้ดหลักของฟังก์ชันนี้ได้ในโฟลเดอร์ของ Skill)
-2. Run `example.py` to see it in action, or use the snippet below: (รัน `example.py` เพื่อดูตัวอย่างการทำงาน หรือดูตัวอย่างโค้ดด้านล่าง)
+1. See `.agents/skills/thai_docx/scripts/thai_docx_helper.py` for Python or `thai_docx_helper.ts` for Node.js / Bun. (ดูโค้ดหลักของฟังก์ชันนี้ได้ในโฟลเดอร์ของ Skill มีทั้ง Python และ TS)
+2. Run `example.py` to see it in action, or use the snippet below: (รัน `example.py` เพื่อดูตัวอย่างการทำงานของฝั่ง Python หรือดูตัวอย่างโค้ดด้านล่าง)
 
 ```python
 from docx import Document

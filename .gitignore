@@ -44,6 +44,3 @@ venv.bak/
 .vscode/
 *.swp
 *.swo
-
-# AI / Agents
-.agents/
